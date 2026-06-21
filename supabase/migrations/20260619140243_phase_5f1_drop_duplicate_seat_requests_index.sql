@@ -1,0 +1,1 @@
+drop index if exists public.seat_requests_trip_occurrence_status_idx;

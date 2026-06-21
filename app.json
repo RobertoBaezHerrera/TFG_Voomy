@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "voomy",
+    "slug": "voomy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.voomy"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-localization",
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      "expo-sqlite",
+      "expo-web-browser"
+    ],
+    "scheme": "voomy",
+    "extra": {
+      "eas": {
+        "projectId": "c6bf1db9-e53d-42af-8149-a98c30fb4c8b"
+      }
+    }
+  }
+}
